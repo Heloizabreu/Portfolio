@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio - Heloiza</title>
+
+<style>
+@font-face {
+    font-family: MinhaFonte;
+    src: local("Georgia");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: MinhaFonte, Georgia, serif;
+    background-color: #fff8fc;
+    color: rgb(102, 84, 102);
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+    color: #805b83;
+    background-image:
+        linear-gradient(135deg, rgba(248,204,229,0.9), rgba(217,201,245,0.9)),
+        radial-gradient(circle at top right, white, #e9c9ed);
+    animation: aparecer 2s;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #eec9e5, #d8cafa);
+}
+
+nav a {
+    color: #684b70;
+    text-decoration: none;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    padding: 35px 10%;
+}
+
+h2 {
+    color: #a16fa5;
+    margin-bottom: 15px;
+}
+
+#sobre {
+    background: linear-gradient(120deg, white, #fceafa);
+}
+
+.projetos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.projeto {
+    flex: 1 1 200px;
+    padding: 20px;
+    background: white;
+    border: 4px solid;
+    border-image: linear-gradient(45deg, #e9acd5, #b9a2e8) 1;
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: scale(1.05) translate(3px, -3px);
+}
+
+.habilidades {
+    column-count: 3;
+    column-gap: 25px;
+}
+
+.habilidades p {
+    background: #f4e3f4;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.interesses {
+    background: linear-gradient(120deg, #fce5f4, #e9e1ff);
+}
+
+button {
+    background: linear-gradient(90deg, #dca9d7, #bda8e9);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08) rotate(2deg);
+}
+
+a:focus-visible {
+    outline: 2px solid currentColor;
+}
+
+section h2, section p {
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ead8ed;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@page {
+    margin: 2cm;
+}
+
+@media print {
+    nav, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .habilidades {
+        column-count: 2;
+    }
+
+    section {
+        padding: 25px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Olá, eu sou a Heloiza!</h1>
+    <p>Estudante de Desenvolvimento de Sistemas</p>
+    <p>Bem-vindo(a) ao meu portfólio!</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#interesses">Interesses</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>
+        Sou estudante do 2º ano do Ensino Médio e faço o curso
+        de Desenvolvimento de Sistemas no SENAI, em Americana.
+        Gosto de aprender coisas novas, explorar diferentes áreas
+        da tecnologia e descobrir como as coisas funcionam.
+       
+    </p>
+</section>
+
+<section id="projetos">
+    <h2>Meus projetos</h2>
+
+    <div class="projetos">
+        <div class="projeto">
+            <h3>Sistema de Receitas</h3>
+            <p>Projeto em PHP e PostgreSQL para cadastrar e gerenciar receitas.</p>
+        </div>
+
+        <div class="projeto">
+            <h3>API de Chamados</h3>
+            <p>API em PHP para controlar chamados de manutenção.</p>
+        </div>
+
+        <div class="projeto">
+            <h3>API de Produtos</h3>
+            <p>API desenvolvida com Node.js e MongoDB.</p>
+        </div>
+
+        <div class="projeto">
+            <h3>TechFix</h3>
+            <p>Site desenvolvido utilizando HTML e CSS.</p>
+        </div>
+    </div>
+</section>
+
+<section id="habilidades">
+    <h2>Minhas habilidades</h2>
+
+    <div class="habilidades">
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>JavaScript</p>
+        <p>PHP</p>
+        <p>Python</p>
+        <p>SQL</p>
+        <p>POO</p>
+        <p>PDO</p>
+        <p>APIs</p>
+        <p>PostgreSQL</p>
+        <p>MongoDB</p>
+        <p>Node.js</p>
+        <p>Inglês</p>
+    </div>
+
+    <p>Nível de programação: Iniciante</p>
+</section>
+
+<section id="interesses" class="interesses">
+    <h2>Meus interesses</h2>
+    <p>
+        Gosto de ouvir música, jogar e cozinhar.
+    </p>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <p>Confira meus projetos no GitHub:</p>
+    <a href="https://github.com/Heloizabreu" target="_blank">
+        Meu GitHub
+    </a>
+    <br><br>
+    <button onclick="window.print()">Imprimir portfólio</button>
+</section>
+
+<footer>
+    <p>© 2026 - Portfólio pessoal | Heloiza</p>
+</footer>
+
+</body>
+</html>

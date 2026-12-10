@@ -7,17 +7,20 @@
 <title>Portfólio - Heloiza</title>
 
 <style>
+/* Define uma fonte para o site */
 @font-face {
     font-family: MinhaFonte;
     src: local("Georgia");
 }
 
+/* Remove as margens e espaçamentos padrões */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Estilização geral da página */
 body {
     font-family: MinhaFonte, Georgia, serif;
     background-color: #fff8fc;
@@ -25,6 +28,7 @@ body {
     line-height: 1.6;
 }
 
+/* Estilização do cabeçalho */
 header {
     text-align: center;
     padding: 60px 20px;
@@ -35,16 +39,19 @@ header {
     animation: aparecer 2s;
 }
 
+/* Define o tamanho do título do cabeçalho */
 header h1 {
     font-size: 40px;
 }
 
+/* Estilização do menu de navegação */
 nav {
     text-align: center;
     padding: 15px;
     background: linear-gradient(90deg, #eec9e5, #d8cafa);
 }
 
+/* Estilização dos links do menu */
 nav a {
     color: #684b70;
     text-decoration: none;
@@ -52,29 +59,35 @@ nav a {
     transition: 0.3s;
 }
 
+/* Muda a cor dos links quando passa o mouse */
 nav a:hover {
     color: white;
 }
 
+/* Define o espaçamento das seções */
 section {
     padding: 35px 10%;
 }
 
+/* Estilização dos títulos das seções */
 h2 {
     color: #a16fa5;
     margin-bottom: 15px;
 }
 
+/* Fundo da seção sobre mim */
 #sobre {
     background: linear-gradient(120deg, white, #fceafa);
 }
 
+/* Organiza os projetos lado a lado */
 .projetos {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
 }
 
+/* Estilização individual de cada projeto */
 .projeto {
     flex: 1 1 200px;
     padding: 20px;
@@ -84,15 +97,18 @@ h2 {
     transition: 0.3s;
 }
 
+/* Aumenta e movimenta o projeto ao passar o mouse */
 .projeto:hover {
     transform: scale(1.05) translate(3px, -3px);
 }
 
+/* Divide as habilidades em três colunas */
 .habilidades {
     column-count: 3;
     column-gap: 25px;
 }
 
+/* Estilização dos itens de habilidades */
 .habilidades p {
     background: #f4e3f4;
     padding: 8px;
@@ -100,10 +116,12 @@ h2 {
     border-radius: 8px;
 }
 
+/* Define o fundo da seção de interesses */
 .interesses {
     background: linear-gradient(120deg, #fce5f4, #e9e1ff);
 }
 
+/* Estilização do botão */
 button {
     background: linear-gradient(90deg, #dca9d7, #bda8e9);
     color: white;
@@ -114,24 +132,29 @@ button {
     transition: 0.3s;
 }
 
+/* Aumenta e gira o botão ao passar o mouse */
 button:hover {
     transform: scale(1.08) rotate(2deg);
 }
 
+/* Adiciona um contorno ao link quando selecionado pelo teclado */
 a:focus-visible {
     outline: 2px solid currentColor;
 }
 
+/* Adiciona espaçamento aos títulos e parágrafos das seções */
 section h2, section p {
     margin-bottom: 12px;
 }
 
+/* Estilização do rodapé */
 footer {
     text-align: center;
     padding: 20px;
     background: #ead8ed;
 }
 
+/* Cria uma animação de entrada para o cabeçalho */
 @keyframes aparecer {
     from {
         opacity: 0;
@@ -143,35 +166,44 @@ footer {
     }
 }
 
+/* Define a margem da página na impressão */
 @page {
     margin: 2cm;
 }
 
+/* Configura a aparência do site ao imprimir */
 @media print {
+    /* Esconde o menu e o botão na impressão */
     nav, button {
         display: none;
     }
 
+    /* Altera as cores para facilitar a impressão */
     body {
         background: white;
         color: black;
     }
 }
 
+/* Adapta o site para telas menores, como celulares */
 @media (max-width: 600px) {
+    /* Diminui o tamanho do título */
     header h1 {
         font-size: 30px;
     }
 
+    /* Ajusta os links do menu */
     nav a {
         display: inline-block;
         margin: 5px;
     }
 
+    /* Divide as habilidades em duas colunas */
     .habilidades {
         column-count: 2;
     }
 
+    /* Diminui o espaçamento das seções */
     section {
         padding: 25px 6%;
     }
@@ -181,12 +213,14 @@ footer {
 
 <body>
 
+<!-- Cabeçalho com apresentação pessoal -->
 <header>
     <h1>Olá, eu sou a Heloiza!</h1>
     <p>Estudante de Desenvolvimento de Sistemas</p>
     <p>Bem-vindo(a) ao meu portfólio!</p>
 </header>
 
+<!-- Menu com links para as seções da página -->
 <nav>
     <a href="#sobre">Sobre</a>
     <a href="#projetos">Projetos</a>
@@ -195,6 +229,7 @@ footer {
     <a href="#contato">Contato</a>
 </nav>
 
+<!-- Seção com informações pessoais -->
 <section id="sobre">
     <h2>Sobre mim</h2>
     <p>
@@ -206,25 +241,30 @@ footer {
     </p>
 </section>
 
+<!-- Seção que apresenta os projetos desenvolvidos -->
 <section id="projetos">
     <h2>Meus projetos</h2>
 
     <div class="projetos">
+        <!-- Primeiro projeto -->
         <div class="projeto">
             <h3>Sistema de Receitas</h3>
             <p>Projeto em PHP e PostgreSQL para cadastrar e gerenciar receitas.</p>
         </div>
 
+        <!-- Segundo projeto -->
         <div class="projeto">
             <h3>API de Chamados</h3>
             <p>API em PHP para controlar chamados de manutenção.</p>
         </div>
 
+        <!-- Terceiro projeto -->
         <div class="projeto">
             <h3>API de Produtos</h3>
             <p>API desenvolvida com Node.js e MongoDB.</p>
         </div>
 
+        <!-- Quarto projeto -->
         <div class="projeto">
             <h3>TechFix</h3>
             <p>Site desenvolvido utilizando HTML e CSS.</p>
@@ -232,6 +272,7 @@ footer {
     </div>
 </section>
 
+<!-- Seção que mostra as habilidades e tecnologias conhecidas -->
 <section id="habilidades">
     <h2>Minhas habilidades</h2>
 
@@ -251,9 +292,11 @@ footer {
         <p>Inglês</p>
     </div>
 
+    <!-- Informa o nível atual de programação -->
     <p>Nível de programação: Iniciante</p>
 </section>
 
+<!-- Seção com os interesses pessoais -->
 <section id="interesses" class="interesses">
     <h2>Meus interesses</h2>
     <p>
@@ -261,6 +304,7 @@ footer {
     </p>
 </section>
 
+<!-- Seção com informações para contato -->
 <section id="contato">
     <h2>Contato</h2>
     <p>Confira meus projetos no GitHub:</p>
@@ -268,9 +312,12 @@ footer {
         Meu GitHub
     </a>
     <br><br>
+
+    <!-- Botão que permite imprimir o portfólio -->
     <button onclick="window.print()">Imprimir portfólio</button>
 </section>
 
+<!-- Rodapé da página -->
 <footer>
     <p>© 2026 - Portfólio pessoal | Heloiza</p>
 </footer>

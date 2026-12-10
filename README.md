@@ -5,7 +5,7 @@ Este projeto é um portfólio pessoal desenvolvido para apresentar um pouco sobr
 
 ## Acesse meu portfólio
 
-https://deft-squirrel-9f6cbd.netlify.app/
+[https://deft-squirrel-9f6cbd.netlify.app/](https://portfolio-heloiza.netlify.app)
 
 ## Tecnologias utilizadas
 
